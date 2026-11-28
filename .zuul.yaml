@@ -1,28 +1,22 @@
 - project:
     check:
       jobs:
-        - name: nodejs-build
-          nodeset: company-nodejs-nodeset
-
-        - name: nodejs-test
-          nodeset: company-nodejs-nodeset
-
-        - name: company-security-scan
-          nodeset: company-security-nodeset
-
-        - name: company-security-audit
-          nodeset: company-security-nodeset
+        - nodejs-build:
+            nodeset: company-nodejs-nodeset
+        - nodejs-test:
+            nodeset: company-nodejs-nodeset
+        - company-security-scan:
+            nodeset: company-security-nodeset
+        - company-security-audit:
+            nodeset: company-security-nodeset
 
     gate:
       jobs:
-        - name: nodejs-build
-          nodeset: company-nodejs-nodeset
-
-        - name: nodejs-test
-          nodeset: company-nodejs-nodeset
-
-        - name: company-security-scan
-          nodeset: company-security-nodeset
-
-        - name: company-security-audit
-          nodeset: company-security-nodeset
+        - nodejs-build:
+            nodeset: company-nodejs-nodeset
+        - nodejs-test:
+            nodeset: company-nodejs-nodeset
+        - company-security-scan:
+            nodeset: company-security-nodeset
+        - company-security-audit:
+            nodeset: company-security-nodeset
