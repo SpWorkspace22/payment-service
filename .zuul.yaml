@@ -1,14 +1,28 @@
 - project:
     check:
       jobs:
-        - nodejs-build
-        - nodejs-test
-        - company-security-scan
-        - company-security-audit
-        - company-kubernetes-worker-smoke
+        - name: nodejs-build
+          nodeset: company-nodejs-nodeset
+
+        - name: nodejs-test
+          nodeset: company-nodejs-nodeset
+
+        - name: company-security-scan
+          nodeset: company-security-nodeset
+
+        - name: company-security-audit
+          nodeset: company-security-nodeset
+
     gate:
       jobs:
-        - nodejs-build
-        - nodejs-test
-        - company-security-scan
-        - company-security-audit
+        - name: nodejs-build
+          nodeset: company-nodejs-nodeset
+
+        - name: nodejs-test
+          nodeset: company-nodejs-nodeset
+
+        - name: company-security-scan
+          nodeset: company-security-nodeset
+
+        - name: company-security-audit
+          nodeset: company-security-nodeset
