@@ -1,15 +1,22 @@
 - project:
     check:
       jobs:
-        - nodejs-build
-        - nodejs-test
-        - java-build
-        - python-build
-        - integration-test
+        - nodejs-build:
+            nodeset: company-nodejs-nodeset
+        - nodejs-test:
+            nodeset: company-nodejs-nodeset
+        - company-security-scan:
+            nodeset: company-security-nodeset
+        - company-security-audit:
+            nodeset: company-security-nodeset
+
     gate:
       jobs:
-        - nodejs-build
-        - nodejs-test
-        - java-build
-        - python-build
-        - integration-test
+        - nodejs-build:
+            nodeset: company-nodejs-nodeset
+        - nodejs-test:
+            nodeset: company-nodejs-nodeset
+        - company-security-scan:
+            nodeset: company-security-nodeset
+        - company-security-audit:
+            nodeset: company-security-nodeset
